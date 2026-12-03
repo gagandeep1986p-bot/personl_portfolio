@@ -43,19 +43,15 @@ nav ul li a{
 /* Hero */
 .hero{
     width:100%;
-    height:165vh;
+    min-height:100vh;
 
     background-image:
-    linear-gradient(rgba(102, 81, 81, 0.45),rgba(78, 88, 95, 0.45)),
+    linear-gradient(rgba(102,81,81,.35),rgba(78,88,95,.35)),
     url("../images/gagandeep.png");
 
-    background-size:cover;
-    background-position:center top;
     background-repeat:no-repeat;
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    background-position:center top;
+    background-size:cover;
 }
 .overlay{
     width:100%;
@@ -777,4 +773,16 @@ display:flex;
     color:green;
     font-weight:bold;
     margin-top:15px;
+}
+@media (max-width:768px){
+
+    .hero{
+        height:70vh;              /* 165vh ki jagah */
+        min-height:500px;
+
+        background-size:contain;  /* Puri image dikhayega */
+        background-position:center top;
+        background-repeat:no-repeat;
+    }
+
 }
